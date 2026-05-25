@@ -1,0 +1,13 @@
+# лог создаётся при запуске, у каждого свой
+app.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# редакторы / ОС
+.vscode/
+.idea/
+.DS_Store
